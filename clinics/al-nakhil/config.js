@@ -146,7 +146,7 @@ window.CLINIC = {
     title: "عيادة النخيل للجلدية · مدينة نصر، القاهرة",
     description: "عيادة النخيل للجلدية والتجميل في مدينة نصر: تنظيف بشرة، ليزر إزالة الشعر، فيلر وبوتوكس، علاج حب الشباب وتساقط الشعر. الكشف 200 ج.م.",
     canonical: "https://mohamedali-ui.github.io/clinic-template/clinics/al-nakhil/",
-    ogImage: "https://mohamedali-ui.github.io/clinic-template/shared/img/gallery-room.webp",
+    ogImage: "https://mohamedali-ui.github.io/clinic-template/shared/img/og-al-nakhil.jpg",
     favicon: "",
     schemaType: "MedicalClinic",
     priceRange: "الكشف 200 ج.م"
