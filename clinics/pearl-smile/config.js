@@ -163,7 +163,7 @@ window.CLINIC = {
     title: "بيرل سمايل · عيادة أسنان في المعادي، القاهرة",
     description: "عيادة بيرل سمايل للأسنان في المعادي: تنظيف، تبييض، تقويم، زراعة، تركيبات، وأسنان أطفال. سعر الكشف يحدد عند التواصل. احجز على واتساب.",
     canonical: "https://mohamedali-ui.github.io/clinic-template/clinics/pearl-smile/",
-    ogImage: "https://mohamedali-ui.github.io/clinic-template/shared/img/hero-clinic.webp",
+    ogImage: "https://mohamedali-ui.github.io/clinic-template/shared/img/og-pearl-smile.jpg",
     favicon: "",
     schemaType: "Dentist",
     priceRange: "السعر يحدد بعد الكشف"
