@@ -16,6 +16,9 @@ window.CLINIC = {
   logo: "img/logo-wordmark.svg",
   logoLight: "img/logo-wordmark-white.svg",
 
+  /* شاشة الافتتاح: مسار صورة الشعار اللي تظهر أول ثانية. سيبه فاضي = مفيش شاشة افتتاح */
+  splash: "img/logo-wordmark-white.svg",
+
   /* ---------- التليفون وواتساب ---------- */
   phone: "011 0419 5812",
   phoneIntl: "+201104195812",
