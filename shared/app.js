@@ -99,7 +99,7 @@
     var logo = C.logo ? '<img class="brand-logo" src="' + esc(C.logo) + '" alt="" width="176" height="47">' : '';
     var text = '<span class="brand-text"><strong>' + esc(C.name) + '</strong>' +
       (C.tagline ? '<small>' + esc(C.tagline) + '</small>' : '') + '</span>';
-    return '<a class="brand" href="./">' + logo + text + '</a>';
+    return '<a class="brand' + (C.logo ? ' has-logo' : '') + '" href="./">' + logo + text + '</a>';
   }
 
   var html = '';
