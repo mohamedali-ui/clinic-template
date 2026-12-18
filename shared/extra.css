@@ -18,3 +18,10 @@
 .team-card .who img{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
 .team-card h3{margin:0}
 .team-card .role{font-size:.82rem;color:var(--muted);margin:2px 0 0}
+
+/* ============================================================
+   اسم العيادة في الهيدر: لو مفيش صورة شعار، بيظهر الاسم مكتوب
+   (التصميم الأصلي كان بيخفي النص ويحط شعار جاهز مكانه)
+   ============================================================ */
+.brand-text{position:static;width:auto;height:auto;padding:0;margin:0;overflow:visible;clip-path:none;white-space:normal}
+.brand:not(:has(.brand-logo))::before{display:none}
