@@ -1,0 +1,20 @@
+/* ============================================================
+   shared/extra.css — حاجات صغيرة زيادة على التصميم الأساسي
+   (أعمدة، قايمة تواصل، سعر الخدمة، خريطة)
+   ============================================================ */
+.cols2{display:grid;gap:clamp(14px,2.4vw,24px);grid-template-columns:1fr}
+@media(min-width:860px){.cols2{grid-template-columns:1fr 1fr}}
+.contact-list{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:12px;font-size:.93rem;color:var(--ink)}
+.contact-list li{display:flex;gap:10px;align-items:flex-start;line-height:1.7}
+.contact-list .ic{width:32px;height:32px;border-radius:10px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;flex:none}
+.contact-list a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.contact-list a:hover{color:var(--blue);border-color:var(--blue)}
+.contact-list .muted{color:var(--muted);font-size:.85rem}
+.price{font-weight:700;color:var(--blue);font-size:.92rem;margin-top:2px}
+.mapbox{margin-top:clamp(14px,2.4vw,24px);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:var(--shadow-s)}
+.mapbox iframe{display:block;width:100%;height:300px;border:0}
+.team-card{align-items:flex-start}
+.team-card .who{display:flex;gap:12px;align-items:center}
+.team-card .who img{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.team-card h3{margin:0}
+.team-card .role{font-size:.82rem;color:var(--muted);margin:2px 0 0}
