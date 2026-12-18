@@ -104,6 +104,11 @@
 
   var html = '';
 
+  /* ---------- شاشة الافتتاح (لو العيادة حاطة صورة) ---------- */
+  if (C.splash) {
+    html += '<div class="splash" id="splash" aria-hidden="true"><img src="' + esc(C.splash) + '" alt=""></div>';
+  }
+
   if (C.demoBar) {
     html += '<div class="demo-bar">' + esc(C.demoBar) + '</div>';
   }
@@ -295,6 +300,43 @@
   }
 
   app.innerHTML = html;
+
+  /* ---------- شاشة الافتتاح: مرة واحدة في الجلسة، ومش بتحبس حد ---------- */
+  var sp = document.getElementById('splash');
+  if (sp) {
+    var removeSplash = function () {
+      if (sp.parentNode) sp.parentNode.removeChild(sp);
+    };
+    var hideSplash = function () {
+      if (!sp.parentNode) return;
+      sp.className = 'splash out';
+      setTimeout(removeSplash, 280);
+    };
+    var seenSplash = false;
+    try { seenSplash = sessionStorage.getItem('clinic_splash') === '1'; } catch (e) {}
+    if (seenSplash) {
+      removeSplash();
+    } else {
+      try { sessionStorage.setItem('clinic_splash', '1'); } catch (e) {}
+      var noMotion = false;
+      try { noMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+      if (noMotion) {
+        removeSplash();
+      } else {
+        /* لو الصورة باظت، الشاشة تتشال فورًا */
+        var spImg = sp.querySelector('img');
+        if (spImg) {
+          if (spImg.complete && spImg.naturalWidth === 0) removeSplash();
+          spImg.addEventListener('error', removeSplash);
+        }
+        /* سقف زمني ثابت — نفس مدة الديمو الأصلي */
+        setTimeout(hideSplash, 620);
+        sp.addEventListener('click', hideSplash);
+        window.addEventListener('scroll', hideSplash, { passive: true, once: true });
+        document.addEventListener('keydown', hideSplash, { once: true });
+      }
+    }
+  }
 
   /* ---------- حركة الظهور ---------- */
   var els = document.querySelectorAll('.reveal');
