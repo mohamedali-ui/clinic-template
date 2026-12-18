@@ -23,7 +23,7 @@ clinics/
     index.html          ← نفس الملف في كل العيادات، متعدّلش فيه
     config.js           ← ← ← ده الملف اللي بتعدّل فيه
   al-nakhil/            ← نفس الحكاية
-  _template/            ← النسخة الفاضية اللي بتنسخ منها
+  template/            ← النسخة الفاضية اللي بتنسخ منها (بتفتح على لينك زي أي عيادة)
 ```
 
 **القاعدة:** كل عيادة = فولدر جوه `clinics/` فيه `index.html` + `config.js`.
@@ -33,12 +33,12 @@ clinics/
 
 ## إضافة عيادة جديدة (من الموبايل)
 
-١. افتح الريبو على GitHub، وادخل على `clinics/_template/`.
+١. افتح الريبو على GitHub، وادخل على `clinics/template/`.
 ٢. دوس على `index.html` → دوس على أيقونة **Copy raw file** (نسخ) → المحتوى بقى في الكليب بورد.
 ٣. ارجع لصفحة الريبو الرئيسية → **Add file** → **Create new file**.
 ٤. في خانة الاسم اكتب: `clinics/اسم-العيادة/index.html` (بالإنجليزي، من غير مسافات، حروف صغيرة، مثلاً `clinics/noor/index.html`).
 ٥. الصق اللي نسخته → **Commit changes**.
-٦. كرر نفس الحكاية مع `config.js`: افتح `clinics/_template/config.js` → انسخه → **Add file** → **Create new file** → الاسم `clinics/اسم-العيادة/config.js` → الصق → **Commit**.
+٦. كرر نفس الحكاية مع `config.js`: افتح `clinics/template/config.js` → انسخه → **Add file** → **Create new file** → الاسم `clinics/اسم-العيادة/config.js` → الصق → **Commit**.
 ٧. افتح `clinics/اسم-العيادة/config.js` من الريبو → دوس على علامة القلم (Edit) → غيّر البيانات → **Commit**.
 
 بعد دقيقة تقريباً الصفحة بتبقى شغالة على:
