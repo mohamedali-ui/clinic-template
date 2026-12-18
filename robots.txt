@@ -1,2 +1,2 @@
 User-agent: *
-Disallow: /clinics/_template/
+Disallow: /clinics/template/
